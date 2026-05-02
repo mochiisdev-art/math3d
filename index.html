@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math 3D Web - Giải Tích & Hình Học 12</title>
+  <link rel="stylesheet" href="./style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="app">
+    <div id="sidebar">
+      <div class="logo">
+        <h1>Math 3D Web</h1>
+        <p>Bản chất Toán học 12</p>
+      </div>
+      <nav id="nav-menu">
+        <div class="menu-category">Giải Tích 12</div>
+        <a href="#" data-topic="khảo_sát" class="active">1. Khảo Sát Hàm Số</a>
+        <a href="#" data-topic="mũ_log">2. Mũ & Logarit</a>
+        <a href="#" data-topic="tích_phân">3. Tích Phân & Ứng Dụng</a>
+        <a href="#" data-topic="số_phức">4. Số Phức</a>
+        
+        <div class="menu-category">Hình Học 12</div>
+        <a href="#" data-topic="đa_diện">1. Khối Đa Diện</a>
+        <a href="#" data-topic="tròn_xoay">2. Nón - Trụ - Cầu</a>
+        <a href="#" data-topic="oxyz">3. Hệ Tọa Độ Oxyz</a>
+      </nav>
+    </div>
+
+    <div id="main-content">
+      <div id="top-bar">
+        <h2 id="topic-title">Khảo Sát Hàm Số & Đạo Hàm</h2>
+        <div class="controls">
+          <button id="btn-toggle-info">Hiển thị Lý Thuyết</button>
+        </div>
+      </div>
+
+      <div id="workspace">
+        <div id="canvas-container">
+          <!-- Three.js Canvas will be injected here -->
+          <div id="overlay-controls"></div>
+        </div>
+
+        <div id="info-panel" class="open">
+          <div class="info-header">
+            <h3>Lý Thuyết Siêu Chi Tiết</h3>
+            <button id="btn-close-info">&times;</button>
+          </div>
+          <div id="info-content">
+            <!-- Theory content injected here based on topic -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
